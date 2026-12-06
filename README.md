@@ -63,3 +63,4 @@ git push
 | [Week 6](week-6/) | Async Requests and Auth | [Day 4](week-6/day-4/) |
 | [Week 6](week-7/) | Dynamic API Apps and Proxy-Key | [Day 1](week-7/day-1/) |
 | [Week 6](week-7/) | Dynamic API Apps and Proxy-Key | [Day 2](week-7/day-2/) |
+| [Week 6](week-7/) | Dynamic API Apps and Proxy-Key | [Day 4](week-7/day-4/) |
