@@ -43,6 +43,15 @@ function makeCard(item) {
   const card = document.createElement("div");
   card.className = "bg-white rounded-xl shadow p-4";
 
+  if (item.cover_i) {
+    const picture = document.createElement("img");
+    picture.src = `https://covers.openlibrary.org/b/id/${item.cover_i}.jpg`;
+    picture.alt = name;
+    picture.className = "h-64 mx-auto rounded-lg mb-3";
+
+    card.appendChild(picture);
+  }
+
   const title = document.createElement("h2");
   title.className = "text-lg font-semibold";
   title.textContent = name;
